@@ -80,9 +80,9 @@ Forgot Password → OTP → Reset Password
   <br>
 🔑 Password System
 <p align="center">
-  <img src="screenshots/Froget_Password.png" width="700"/>
+  <img src="screenshots/Forget_Password.png" width="700"/>
   <br><br>
-  <img src="screenshots/Reset_Password.png" width="700"/>
+  <img src="screenshots/Reset_password.png" width="700"/>
   <br><br>
   <img src="screenshots/Update_Password.png" width="700"/>
 </p>
