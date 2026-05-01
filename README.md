@@ -57,16 +57,35 @@ Forgot Password → OTP → Reset Password
 🔐 Authentication
 <p align="center">
   <img src="screenshots/Login.png" width="700"/>
-  <br><br>
+  <br>
+  <br>
   <img src="screenshots/Register.png" width="700"/>
 </p>
+
 👤 Profile
+<p align="center">
+  <img src="screenshots/Create_Profile.png" width="700"/>
+  <br><br>
+  <img src="screenshots/View_Profile.png" width="700"/>
+</p>
 
 🤖 AI Matching
+<p align="center">
+  <img src="screenshots/Match.png" width="700"/>
+</p>
 
 ❤️ Interest System
-
+<p align="center">
+  <img src="screenshots/Interest.png" width="700"/>
+  <br>
 🔑 Password System
+<p align="center">
+  <img src="screenshots/Froget_Password.png" width="700"/>
+  <br><br>
+  <img src="screenshots/Reset_Password.png" width="700"/>
+  <br><br>
+  <img src="screenshots/Update_Password.png" width="700"/>
+</p>
 
 📌 API Endpoints
 POST /auth/register
